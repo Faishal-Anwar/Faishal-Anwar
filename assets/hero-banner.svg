@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 350" width="1200" height="350">
+  <defs>
+    <clipPath id="stageClip"><rect x="0" y="0" width="1200" height="350" rx="18" ry="18"/></clipPath>
+    <clipPath id="avClip"><circle cx="80" cy="78" r="36"/></clipPath>
+
+    <radialGradient id="gBlue" cx="14%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#080D1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gEm" cx="86%" cy="84%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080D1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gCor" cx="72%" cy="10%" r="36%">
+      <stop offset="0%" stop-color="#FF6B78" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080D1A" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111A30" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0A1020" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <filter id="neonSoft" filterUnits="userSpaceOnUse" x="620" y="0" width="580" height="350">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="neonStrong" filterUnits="userSpaceOnUse" x="620" y="0" width="580" height="350">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      @keyframes flowDash {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes flowLoop {
+        from { stroke-dashoffset: 60; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodeHi1 {
+        0%, 24% { stroke-opacity: 1; }
+        30%, 100% { stroke-opacity: 0.38; }
+      }
+      @keyframes nodeHi2 {
+        0%, 22% { stroke-opacity: 0.38; }
+        28%, 50% { stroke-opacity: 1; }
+        56%, 100% { stroke-opacity: 0.38; }
+      }
+      @keyframes nodeHi3 {
+        0%, 48% { stroke-opacity: 0.38; }
+        54%, 76% { stroke-opacity: 1; }
+        82%, 100% { stroke-opacity: 0.38; }
+      }
+      @keyframes nodeHi4 {
+        0%, 72% { stroke-opacity: 0.38; }
+        78%, 98% { stroke-opacity: 1; }
+        100% { stroke-opacity: 0.38; }
+      }
+      .dot-live { animation: pulseDot 2s ease-in-out infinite; }
+      .aura-anim { animation: breathe 6s ease-in-out infinite; }
+      .wire-anim { stroke-dasharray: 8 16; animation: flowDash 1.4s linear infinite; }
+      .loop-anim { stroke-dasharray: 6 14; animation: flowLoop 2.2s linear infinite; }
+      .n1-rim { animation: nodeHi1 4.8s ease-in-out infinite; }
+      .n2-rim { animation: nodeHi2 4.8s ease-in-out infinite; }
+      .n3-rim { animation: nodeHi3 4.8s ease-in-out infinite; }
+      .n4-rim { animation: nodeHi4 4.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stageClip)">
+    <!-- Base Studio Canvas -->
+    <rect x="0" y="0" width="1200" height="350" fill="#080D1A"/>
+    <rect class="aura-anim" x="0" y="0" width="1200" height="350" fill="url(#gBlue)"/>
+    <rect class="aura-anim" x="0" y="0" width="1200" height="350" fill="url(#gEm)"/>
+    <rect x="0" y="0" width="1200" height="350" fill="url(#gCor)"/>
+    <rect x="0" y="0" width="1200" height="350" fill="url(#dotGrid)"/>
+
+    <!-- ================= LEFT: IDENTITY & METRICS ================= -->
+    <!-- Avatar Ring -->
+    <circle cx="80" cy="78" r="42" fill="#10B981" fill-opacity="0.14"/>
+    <circle cx="80" cy="78" r="37.5" fill="#0B1325" stroke="#34D399" stroke-width="2.5"/>
+    <image href="data:image/jpeg;base64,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" x="44" y="42" width="72" height="72" clip-path="url(#avClip)" preserveAspectRatio="xMidYMin slice"/>
+
+    <!-- Status Pill -->
+    <rect x="136" y="42" width="378" height="24" rx="12" fill="#10B981" fill-opacity="0.13" stroke="#34D399" stroke-opacity="0.40" stroke-width="1"/>
+    <circle class="dot-live" cx="151" cy="54" r="3.5" fill="#34D399"/>
+    <text x="162" y="58" class="sans" fill="#6EE7B7" font-size="10.5" font-weight="800" letter-spacing="0.9">AI &amp; ML SYSTEMS ENGINEER · AVAILABLE ON UPWORK</text>
+
+    <!-- Name -->
+    <text x="136" y="106" class="sans" fill="#F8FAFC" font-size="38" font-weight="900" letter-spacing="-0.8">Faishal <tspan fill="#38BDF8">Anwar</tspan></text>
+
+    <!-- Bio Copy -->
+    <text x="44" y="156" class="sans" fill="#94A3B8" font-size="15.5" font-weight="500">
+      Engineering production <tspan fill="#E2E8F0" font-weight="700">n8n AI automation</tspan>, <tspan fill="#E2E8F0" font-weight="700">self-hosted Docker pipelines</tspan>,
+    </text>
+    <text x="44" y="180" class="sans" fill="#94A3B8" font-size="15.5" font-weight="500">
+      <tspan fill="#E2E8F0" font-weight="700">grounded RAG systems</tspan>, and <tspan fill="#E2E8F0" font-weight="700">YOLO Computer Vision</tspan> — built with
+    </text>
+    <text x="44" y="204" class="sans" fill="#94A3B8" font-size="15.5" font-weight="500">
+      deterministic QA gates &amp; live alerts so nothing fails silently.
+    </text>
+
+    <!-- 3 Crisp Metric Chips (Single Clean Row) -->
+    <g transform="translate(44, 240)">
+      <rect x="0" y="0" width="182" height="38" rx="10" fill="#0F172A" fill-opacity="0.90" stroke="#94A3B8" stroke-opacity="0.24"/>
+      <text x="14" y="24" class="sans" font-size="13" font-weight="900" fill="#FF6B78">64-Node <tspan fill="#CBD5E1" font-size="11.5" font-weight="600">Live AI Pipeline</tspan></text>
+
+      <rect x="194" y="0" width="206" height="38" rx="10" fill="#0F172A" fill-opacity="0.90" stroke="#94A3B8" stroke-opacity="0.24"/>
+      <text x="208" y="24" class="sans" font-size="13" font-weight="900" fill="#34D399">3 Stacks <tspan fill="#CBD5E1" font-size="11.5" font-weight="600">Docker + Postgres E2E</tspan></text>
+
+      <rect x="412" y="0" width="194" height="38" rx="10" fill="#0F172A" fill-opacity="0.90" stroke="#94A3B8" stroke-opacity="0.24"/>
+      <text x="426" y="24" class="sans" font-size="13" font-weight="900" fill="#38BDF8">50+ Devs <tspan fill="#CBD5E1" font-size="11.5" font-weight="600">Mentored (IDCamp)</tspan></text>
+    </g>
+
+    <!-- Subtle Footer Line on Left -->
+    <text x="44" y="314" class="mono" fill="#64748B" font-size="11">INDONESIA (UTC+7 · US/EU OVERLAP)  ·  100% CLIENT-OWNED CODE &amp; DOCKER</text>
+
+    <!-- ================= RIGHT: LIVE ANIMATED PIPELINE CARD ================= -->
+    <rect x="684" y="26" width="474" height="298" rx="16" fill="url(#cardBg)" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1.2"/>
+
+    <!-- Window Header -->
+    <circle cx="706" cy="48" r="4.5" fill="#EF4444"/>
+    <circle cx="721" cy="48" r="4.5" fill="#F59E0B"/>
+    <circle cx="736" cy="48" r="4.5" fill="#10B981"/>
+    <text x="756" y="52" class="mono" fill="#94A3B8" font-size="11">n8n-production-engine.json</text>
+    <circle class="dot-live" cx="1064" cy="48" r="3.5" fill="#34D399"/>
+    <text x="1074" y="52" class="mono" fill="#34D399" font-size="10.5" font-weight="700">24/7 LIVE</text>
+    <line x1="684" y1="68" x2="1158" y2="68" stroke="#94A3B8" stroke-opacity="0.14"/>
+
+    <!-- Animated Vertical Pipeline Wires + Self-Healing Loop -->
+    <!-- Base vertical tracks -->
+    <path d="M 885 112 L 885 130" stroke="#1E293B" stroke-width="3" fill="none"/>
+    <path d="M 885 170 L 885 188" stroke="#1E293B" stroke-width="3" fill="none"/>
+    <path d="M 885 228 L 885 246" stroke="#1E293B" stroke-width="3" fill="none"/>
+
+    <!-- Glowing animated beams on straight tracks -->
+    <path class="wire-anim" d="M 885 112 L 885 130" stroke="#38BDF8" stroke-width="3.5" fill="none" filter="url(#neonSoft)"/>
+    <path class="wire-anim" d="M 885 170 L 885 188" stroke="#818CF8" stroke-width="3.5" fill="none" filter="url(#neonSoft)"/>
+    <path class="wire-anim" d="M 885 228 L 885 246" stroke="#34D399" stroke-width="3.5" fill="none" filter="url(#neonSoft)"/>
+
+    <!-- Animated Self-Healing Retry Arc (IF QA Gate -> AI + Python) -->
+    <path d="M 1068 208 C 1106 208 1106 150 1068 150" stroke="#334155" stroke-width="2.2" stroke-dasharray="4 4" fill="none"/>
+    <path id="retryPath" class="loop-anim" d="M 1068 208 C 1106 208 1106 150 1068 150" stroke="#FBBF24" stroke-width="2.8" fill="none" filter="url(#neonSoft)"/>
+    <text x="1127" y="182" class="mono" fill="#FBBF24" font-size="9" font-weight="700" text-anchor="middle">RETRY</text>
+
+    <!-- Traveling Neon Energy Packet along Main Spine -->
+    <path id="spinePath" d="M 885 95 L 885 268" fill="none"/>
+    <circle r="4.5" fill="#38BDF8" filter="url(#neonStrong)">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 885 95 L 885 268"/>
+      <animate attributeName="fill" values="#38BDF8;#818CF8;#34D399;#34D399" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.2" fill="#FFFFFF">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 885 95 L 885 268"/>
+    </circle>
+
+    <!-- Traveling Amber Orb along Retry Loop -->
+    <circle r="3.5" fill="#FBBF24" filter="url(#neonSoft)">
+      <animateMotion dur="2.8s" repeatCount="indefinite" path="M 1068 208 C 1106 208 1106 150 1068 150"/>
+    </circle>
+
+    <!-- 4 Pipeline Nodes -->
+    <!-- Node 1 -->
+    <rect class="n1-rim" x="706" y="78" width="362" height="36" rx="9" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
+    <text x="720" y="95" class="sans" fill="#F8FAFC" font-size="12" font-weight="800">1. Multi-Channel Intake</text>
+    <text x="720" y="108" class="sans" fill="#94A3B8" font-size="10">Webhooks · PDFs · Forms · APIs</text>
+    <rect x="996" y="86" width="60" height="20" rx="6" fill="#38BDF8" fill-opacity="0.15"/>
+    <text x="1026" y="99" class="mono" fill="#7DD3FC" font-size="9.5" font-weight="700" text-anchor="middle">INGEST</text>
+
+    <!-- Node 2 -->
+    <rect class="n2-rim" x="706" y="132" width="362" height="38" rx="9" fill="#0F172A" stroke="#818CF8" stroke-width="1.4"/>
+    <text x="720" y="149" class="sans" fill="#F8FAFC" font-size="12" font-weight="800">2. AI + Python Engine</text>
+    <text x="720" y="162" class="sans" fill="#94A3B8" font-size="10">OpenAI · Claude · RAG · YOLO11</text>
+    <rect x="996" y="141" width="60" height="20" rx="6" fill="#818CF8" fill-opacity="0.18"/>
+    <text x="1026" y="154" class="mono" fill="#C7D2FE" font-size="9.5" font-weight="700" text-anchor="middle">MODEL</text>
+
+    <!-- Node 3 -->
+    <rect class="n3-rim" x="706" y="188" width="362" height="40" rx="9" fill="#0F172A" stroke="#34D399" stroke-width="1.4"/>
+    <text x="720" y="206" class="sans" fill="#F8FAFC" font-size="12" font-weight="800">3. Deterministic QA Gates</text>
+    <text x="720" y="219" class="sans" fill="#94A3B8" font-size="10">JSON Schema · Math Audit · Dedup Guard</text>
+    <rect x="990" y="198" width="66" height="20" rx="6" fill="#10B981" fill-opacity="0.18"/>
+    <text x="1023" y="211" class="mono" fill="#6EE7B7" font-size="9.5" font-weight="700" text-anchor="middle">VERIFIED</text>
+
+    <!-- Node 4 -->
+    <rect class="n4-rim" x="706" y="246" width="362" height="38" rx="9" fill="#0F172A" stroke="#FF6B78" stroke-width="1.4"/>
+    <text x="720" y="263" class="sans" fill="#F8FAFC" font-size="12" font-weight="800">4. Zero Silent Failures</text>
+    <text x="720" y="276" class="sans" fill="#94A3B8" font-size="10">Postgres Ledger · Prometheus · Alerts</text>
+    <rect x="990" y="255" width="66" height="20" rx="6" fill="#FF6B78" fill-opacity="0.18"/>
+    <text x="1023" y="268" class="mono" fill="#FDA4AF" font-size="9.5" font-weight="700" text-anchor="middle">24/7 OPS</text>
+
+    <!-- Live Stream Telemetry Strip inside card bottom -->
+    <text x="706" y="308" class="mono" fill="#34D399" font-size="10.5">✓ E2E: 7/7 passed · 0 dupes · alerts armed · Docker ready</text>
+
+    <!-- Outer Subtle Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="17.5" fill="none" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.upwork.com/freelancers/~019bc5a8fe0ec0a195">
-    <img src="./assets/hero-banner.png" alt="Faishal Anwar — AI & ML Systems Engineer" width="100%" />
+    <img src="./assets/hero-banner.svg" alt="Faishal Anwar — AI & ML Systems Engineer" width="100%" />
   </a>
 </p>
 
@@ -30,8 +30,8 @@ Reproducible 1-command Docker Compose architectures with live Ops Consoles, dete
       <h4><a href="https://github.com/Faishal-Anwar/n8n-ai-lead-qualification-engine">01 · AI Lead Qualification Engine</a></h4>
       <p>Multi-channel webhook intake, case-insensitive PostgreSQL duplicate guard, 0–100 HOT/WARM/COLD AI scoring, CRM sync, and instant sales alerts.</p>
       <p>
-        <img src="https://img.shields.io/badge/n8n-FF6B78?style=flat-square&logo=n8n&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/n8n-0F172A?style=flat-square&logo=n8n&logoColor=FF6B78" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8" />
         <img src="https://img.shields.io/badge/E2E-7%2F7%20Passed-10B981?style=flat-square" />
       </p>
     </td>
@@ -42,8 +42,8 @@ Reproducible 1-command Docker Compose architectures with live Ops Consoles, dete
       <h4><a href="https://github.com/Faishal-Anwar/n8n-ai-invoice-extractor-pipeline">02 · AI Invoice PDF Extractor</a></h4>
       <p>Real PDF extraction with deterministic JS subtotal + tax math verification catching overcharges, double-pay blocking, and accounting CSV export.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" />
+        <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED" />
         <img src="https://img.shields.io/badge/E2E-7%2F7%20Passed-10B981?style=flat-square" />
       </p>
     </td>
@@ -54,8 +54,8 @@ Reproducible 1-command Docker Compose architectures with live Ops Consoles, dete
       <h4><a href="https://github.com/Faishal-Anwar/n8n-ai-rag-support-assistant">03 · Enterprise RAG Support Bot</a></h4>
       <p>Grounded knowledge-base retrieval enforcing <code>[Document, p.X]</code> citations, <code>&lt;0.42</code> abstention guard blocking hallucinations, and human escalation.</p>
       <p>
-        <img src="https://img.shields.io/badge/RAG-818CF8?style=flat-square" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/RAG-0F172A?style=flat-square&logoColor=A5B4FC" />
+        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688" />
         <img src="https://img.shields.io/badge/E2E-7%2F7%20Passed-10B981?style=flat-square" />
       </p>
     </td>
@@ -65,7 +65,7 @@ Reproducible 1-command Docker Compose architectures with live Ops Consoles, dete
 <br/>
 
 <p align="center">
-  <img src="./assets/engineering-principles.png" alt="How I Engineer Production AI Systems" width="100%" />
+  <img src="./assets/engineering-principles.svg" alt="How I Engineer Production AI Systems" width="100%" />
 </p>
 
 <br/>
@@ -79,18 +79,20 @@ Reproducible 1-command Docker Compose architectures with live Ops Consoles, dete
 | **Backend & Data** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![JavaScript](https://img.shields.io/badge/JavaScript%20%2F%20Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=34D399) ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8) |
 | **Infra & Observability** | ![Docker](https://img.shields.io/badge/Docker%20Compose-0F172A?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux%20VPS%20%2B%20SSL-0F172A?style=flat-square&logo=linux&logoColor=FBBF24) ![Prometheus](https://img.shields.io/badge/Prometheus-0F172A?style=flat-square&logo=prometheus&logoColor=E6522C) ![Grafana](https://img.shields.io/badge/Grafana-0F172A?style=flat-square&logo=grafana&logoColor=F46800) |
 
----
+<details>
+<summary><b>Additional Production Highlights (64-Node n8n · YOLO11-OBB · Prometheus/Grafana)</b></summary>
+<br/>
 
-## Additional Production Highlights
 - **64-Node Self-Hosted n8n AI Media Pipeline** — Programmatically generated workflow JSON in Python with separate AI editorial + fact-check revision loops, deterministic scoring gates, TTS silence slicing, and FFmpeg QA.
 - **Industrial Micro-Part Visual Counting System (YOLO11n-OBB-P2)** — High-density object counting achieving **0 counting error** across dense industrial micro-part clusters (116 / 101 / 63 objects).
 - **Real-Time API Monitoring & Alerting** — Containerized FastAPI + Prometheus + Grafana stack tracking latency, error spikes, and live threshold alerts.
 
----
+</details>
+
+<br/>
 
 <p align="center">
-  <b>Need a reliable n8n AI pipeline, Zapier/Make migration to Docker, or custom Python/RAG system?</b><br/><br/>
   <a href="https://www.upwork.com/freelancers/~019bc5a8fe0ec0a195">
-    <img src="https://img.shields.io/badge/Start%20a%20Conversation%20on%20Upwork%20%E2%86%92-10B981?style=for-the-badge&logo=upwork&logoColor=white" alt="Message Faishal on Upwork" />
+    <img src="./assets/cta-footer.svg" alt="Message Faishal Anwar on Upwork" width="100%" />
   </a>
 </p>
