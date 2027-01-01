@@ -64,6 +64,53 @@ Reproducible 1-command Docker Compose architectures with live Ops Consoles, dete
 
 <br/>
 
+## Featured Data Engineering, Deep Learning & MLOps Systems
+
+End-to-end data pipelines, custom TensorFlow architectures, and production MLflow CI/CD systems with automated testing, Docker Hub delivery, and live Prometheus/Grafana drift alerting.
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://github.com/Faishal-Anwar/fashion-studio-etl-pipeline">
+        <img src="https://raw.githubusercontent.com/Faishal-Anwar/fashion-studio-etl-pipeline/main/assets/02_competitor_pricing_insights.png" alt="Fashion Studio Multi-Sink ETL Pipeline" width="100%" />
+      </a>
+      <h4><a href="https://github.com/Faishal-Anwar/fashion-studio-etl-pipeline">04 · Multi-Sink Fashion ETL Pipeline</a></h4>
+      <p>Modular Python ETL scraping 1,000 retail listings into CSV, PostgreSQL 16, and Google Sheets API with strict schema validation and GitHub Actions CI.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Coverage-100%25-10B981?style=flat-square" />
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://github.com/Faishal-Anwar/bitcoin-multistep-seq2seq-lstm">
+        <img src="https://raw.githubusercontent.com/Faishal-Anwar/bitcoin-multistep-seq2seq-lstm/main/assets/07_forecast_24h_seq2seq_autoregressive.png" alt="Bitcoin 24-Step Custom Seq2Seq LSTM" width="100%" />
+      </a>
+      <h4><a href="https://github.com/Faishal-Anwar/bitcoin-multistep-seq2seq-lstm">05 · 24-Step Custom Seq2Seq LSTM</a></h4>
+      <p>From-scratch TensorFlow/Keras custom layers (MHA, Dense, LayerNorm) & two-phase autoregressive training for multivariate 24-hour Bitcoin forecasting.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TensorFlow-0F172A?style=flat-square&logo=tensorflow&logoColor=FF6F00" />
+        <img src="https://img.shields.io/badge/Seq2Seq%20%2B%20MHA-0F172A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Test%20MAE-0.0036-10B981?style=flat-square" />
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://github.com/Faishal-Anwar/Workflow-CI">
+        <img src="https://raw.githubusercontent.com/Faishal-Anwar/Workflow-CI/main/assets/02_grafana_monitoring_dashboard.png" alt="End-to-End MLOps CI/CD and Drift Monitoring" width="100%" />
+      </a>
+      <h4><a href="https://github.com/Faishal-Anwar/Workflow-CI">06 · MLOps CI/CD &amp; Drift Monitoring</a></h4>
+      <p>Automated MLflow Project retraining, Docker Hub serving image publishing, 12-metric Prometheus exporter, and live Grafana prediction/data drift alerts.</p>
+      <p>
+        <img src="https://img.shields.io/badge/MLflow-0F172A?style=flat-square&logo=mlflow&logoColor=0194E2" />
+        <img src="https://img.shields.io/badge/Docker%20Hub-0F172A?style=flat-square&logo=docker&logoColor=2496ED" />
+        <img src="https://img.shields.io/badge/Grafana-12%20Metrics-10B981?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <p align="center">
   <img src="./assets/engineering-principles.svg" alt="How I Engineer Production AI Systems" width="100%" />
 </p>
